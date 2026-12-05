@@ -14,7 +14,7 @@ const ABOUT = [
 const PROJECTS = [
   {
     slug: 'safetypulse', path: '~/pxa-labs/safetypulse', name: 'SafetyPulse',
-    tag: 'Lexsi AI Safety Hackathon 2026 · 9th globally',
+    tag: 'Lexsi AI Safety Hackathon 2026 · 9th of 369 submissions',
     desc: 'LLM safety-drift monitor. Scores every fine-tuning checkpoint with a Circuit Integrity Score; flagged each unsafe held-out checkpoint 1–3 checkpoints before attack success rose. pip install safetypulse · 186 tests in CI.',
     stack: 'Python · PyTorch · Hugging Face · PEFT/LoRA',
   },
