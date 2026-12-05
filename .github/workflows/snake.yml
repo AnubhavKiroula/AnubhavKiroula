@@ -35,7 +35,8 @@ jobs:
       - name: Generate contributions.json
         run: |
           python -c "
-          import urllib.request, json, os
+          import urllib.request, json, os, datetime
+          year = str(datetime.datetime.now(datetime.timezone.utc).year)
           try:
               req = urllib.request.Request('https://github-contributions-api.jogruber.de/v4/AnubhavKiroula?format=nested', headers={'User-Agent': 'Mozilla/5.0'})
               with urllib.request.urlopen(req, timeout=10) as response:
@@ -43,7 +44,7 @@ jobs:
               totals = data.get('total', {})
               total_all_years = sum(totals.values())
               contributions_2026 = totals.get('2026', 0)
-              output_data = {'total': total_all_years, '2026': contributions_2026, '2025': totals.get('2025', 0)}
+              output_data = {'total': total_all_years, 'thisYear': totals.get(year, 0), '2026': contributions_2026, '2025': totals.get('2025', 0)}
               os.makedirs('dist', exist_ok=True)
               with open('dist/contributions.json', 'w') as f:
                   json.dump(output_data, f)
@@ -52,7 +53,7 @@ jobs:
               print('Error generating contributions.json:', e)
               os.makedirs('dist', exist_ok=True)
               with open('dist/contributions.json', 'w') as f:
-                  json.dump({'total': 0, '2026': 0, '2025': 0}, f)
+                  json.dump({'total': 0, 'thisYear': 0, '2026': 0, '2025': 0}, f)
           "
           
       - name: Push to output branch
