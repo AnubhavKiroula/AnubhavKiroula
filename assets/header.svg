@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Anubhav Kiroula — Software Developer, AI/ML Engineer, Backend Systems">
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .reveal { animation: reveal 1.2s steps(24) forwards; }
+    .l1 { clip-path: inset(0 100% 0 0); animation-delay: .3s; }
+    .l2 { opacity: 0; animation: fade .8s ease-out 1.4s forwards; }
+    .l3 { opacity: 0; animation: fade .8s ease-out 2s forwards; }
+    .l4 { clip-path: inset(0 100% 0 0); animation-delay: 2.6s; }
+    .l5 { opacity: 0; animation: fade .8s ease-out 3.8s forwards; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes reveal { to { clip-path: inset(0 0 0 0); } }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <defs>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset=".55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".85" cy="0" r=".9">
+      <stop offset="0" stop-color="#0e7490" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x=".5" y=".5" width="839" height="239" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x=".5" y=".5" width="839" height="239" rx="12" fill="url(#glow)"/>
+  <path d="M.5 36h839" stroke="#30363d"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="18" r="6" fill="#28c840"/>
+  <text x="420" y="23" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">anubhav@gehu: ~</text>
+
+  <text x="32" y="72" class="mono reveal l1" font-size="15" fill="#e6edf3"><tspan fill="#3fb950">$</tspan> whoami</text>
+  <text x="32" y="120" class="sans l2" font-size="44" font-weight="800" fill="url(#name)">Anubhav Kiroula</text>
+  <text x="32" y="150" class="sans l3" font-size="17" fill="#bae6fd">Software Developer · AI/ML Engineer · Backend Systems</text>
+  <text x="32" y="190" class="mono reveal l4" font-size="15" fill="#e6edf3"><tspan fill="#3fb950">$</tspan> cat focus.txt</text>
+  <text x="32" y="214" class="mono l5" font-size="14" fill="#8b949e">LLM safety · reinforcement learning · distributed backends<tspan class="cursor" fill="#7dd3fc"> ▋</tspan></text>
+</svg>
