@@ -46,12 +46,10 @@ Second-year B.Tech CSE (AI & ML) student at **Graphic Era Hill University, Dehra
 
 ---
 
-## 🌍 Community & Open Source
+## Open Source & Community
 
-- 🏛️ Active member of **FOSS Club** — advocating for free and open-source software
-- 🤝 Contributor to **[AOSSIE](https://gitlab.com/aossie)** and **[FirstContributions](https://github.com/firstcontributions/first-contributions)**
-- 🧑‍🏫 Mentor peers in **resume optimization**, **backend development**, and **open-source onboarding**
-- 💬 Believer in **building in public** and **learning through collaboration**
+- **Technical Core Member, FOSS Club GEHU** (Jun 2026 – present) — help peers get started with open-source workflows
+- Contributor to **[AOSSIE](https://gitlab.com/aossie)** and **[First Contributions](https://github.com/firstcontributions/first-contributions)**
 
 ---
 
