@@ -36,59 +36,12 @@ Second-year B.Tech CSE (AI & ML) student at **Graphic Era Hill University, Dehra
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### 🔗 Languages
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,go,dart,html,css&theme=dark" alt="Languages" />
-</div>
-
-### 🔗 Frontend
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,flutter&theme=dark" alt="Frontend" />
-</div>
-
-### 🔗 Backend & Infra
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,docker,postgres&theme=dark" alt="Backend & Infra" />
-</div>
-
-### 🔗 Databases
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,supabase&theme=dark" alt="Databases" />
-</div>
-
-### 🔗 ML & AI
-<div align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white&labelColor=0a2a3a" height="46" alt="NumPy" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white&labelColor=0a2a3a" height="46" alt="Pandas" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white&labelColor=0a2a3a" height="46" alt="Scikit-learn" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black&labelColor=0a2a3a" height="46" alt="HuggingFace" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Reinforcement%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white&labelColor=0a2a3a" height="46" alt="RL" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&labelColor=0a2a3a" height="46" alt="Matplotlib" />
-</div>
-
-### 🔗 DevOps & Tools
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,docker,github,githubactions,linux,vscode&theme=dark" alt="DevOps & Tools" />
-</div>
-
-### 🔗 Concepts
-<div align="center">
-  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white&labelColor=0a2a3a" height="46" alt="REST APIs" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/DSA-4A90D9?style=flat-square&labelColor=0a2a3a" height="46" alt="DSA" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/OOP-8B5CF6?style=flat-square&labelColor=0a2a3a" height="46" alt="OOP" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Computer%20Networks-0A66C2?style=flat-square&labelColor=0a2a3a" height="46" alt="Computer Networks" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Operating%20Systems-333333?style=flat-square&logo=linux&logoColor=white&labelColor=0a2a3a" height="46" alt="OS" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,ts,js,go,pytorch,sklearn,fastapi,nodejs,express,react,postgres,redis,docker,githubactions,linux,git&perline=9&theme=dark" alt="Python, C++, C, TypeScript, JavaScript, Go, PyTorch, scikit-learn, FastAPI, Node.js, Express, React, PostgreSQL, Redis, Docker, GitHub Actions, Linux, Git" />
+  <br/>
+  <sub>Also: Hugging Face (Transformers, PEFT/LoRA) · NumPy · Pandas · Prometheus · CMake · RL · RAG</sub>
 </div>
 
 ---
