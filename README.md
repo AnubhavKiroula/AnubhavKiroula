@@ -10,7 +10,9 @@
 
 ## About
 
-Second-year B.Tech CSE (AI & ML) student at **Graphic Era Hill University, Dehradun** (CGPA 9.18). I work on **AI safety** and **reinforcement learning**, and build the backend systems around them with Node.js, FastAPI, Redis and Docker.
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="B.Tech CSE (AI & ML) at Graphic Era Hill University, CGPA 9.18, class of 2029. Focus: AI safety, reinforcement learning, backend systems. Recent: SafetyPulse, 9th globally at the Lexsi AI Safety Hackathon 2026. Research: RL for data cleaning, paper selected for publication. Community: Technical Core Member, FOSS Club GEHU; IEEE SoC 2026, Rank 2." />
+</p>
 
 ---
 
