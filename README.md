@@ -82,37 +82,24 @@ Second-year B.Tech CSE (AI & ML) student at **Graphic Era Hill University, Dehra
 
 ---
 
-## 🤝 Connect
+## Connect
 
 <div align="center">
-  <a href="https://github.com/AnubhavKiroula">
-    <img src="https://img.shields.io/badge/GitHub-AnubhavKiroula-7dd3fc?style=for-the-badge&logo=github&logoColor=7dd3fc&labelColor=0a2a3a" alt="GitHub" />
-  </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/anubhav-kiroula-109641376">
     <img src="https://img.shields.io/badge/LinkedIn-Anubhav%20Kiroula-7dd3fc?style=for-the-badge&logo=linkedin&logoColor=7dd3fc&labelColor=0a2a3a" alt="LinkedIn" />
   </a>
   &nbsp;
   <a href="mailto:anubhavkiroula1@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-anubhavkiroula1-7dd3fc?style=for-the-badge&logo=gmail&logoColor=7dd3fc&labelColor=0a2a3a" alt="Gmail" />
+    <img src="https://img.shields.io/badge/Email-anubhavkiroula1-7dd3fc?style=for-the-badge&logo=gmail&logoColor=7dd3fc&labelColor=0a2a3a" alt="Email" />
   </a>
   &nbsp;
   <a href="https://anubhav-kiroula-portfolio-website.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-anubhav--kiroula--portfolio--website.vercel.app-7dd3fc?style=for-the-badge&logo=google-chrome&logoColor=7dd3fc&labelColor=0a2a3a" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-7dd3fc?style=for-the-badge&logo=google-chrome&logoColor=7dd3fc&labelColor=0a2a3a" alt="Portfolio" />
   </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=nord&border=true" alt="Random Dev Quote" />
-</div>
-
-<br/>
-
-<div align="center">
-  <b>💡 "Keep learning, keep building!"</b><br/>
-  <i>Open to collaborations, internships, and open-source contributions.</i>
+  &nbsp;
+  <a href="https://leetcode.com/Anubhav_2007">
+    <img src="https://img.shields.io/badge/LeetCode-Anubhav__2007-7dd3fc?style=for-the-badge&logo=leetcode&logoColor=7dd3fc&labelColor=0a2a3a" alt="LeetCode" />
+  </a>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a2a3a,60:0d3347,100:0d1117&height=120&section=footer&animation=fadeIn" />
