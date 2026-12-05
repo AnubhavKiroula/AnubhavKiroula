@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="200" viewBox="0 0 414 200" role="img" aria-label="Mandate: Spending guardrails for AI shopping agents: every agent purchase is checked against user-set limits before a PayPal sandbox payment. I owned the LLM component.">
+<style>.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}</style>
+<defs><radialGradient id="g" cx=".9" cy="0" r=".9"><stop offset="0" stop-color="#0e7490" stop-opacity=".28"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="413" height="199" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x=".5" y=".5" width="413" height="199" rx="10" fill="url(#g)"/>
+<path d="M.5 30h413" stroke="#30363d"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f57"/><circle cx="34" cy="15" r="5" fill="#febc2e"/><circle cx="50" cy="15" r="5" fill="#28c840"/>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">
+<text x="207" y="19" text-anchor="middle" font-size="11" fill="#8b949e">~/pxa-labs/mandate</text>
+<text x="20" y="60" font-size="15" font-weight="700" fill="#7dd3fc"><tspan fill="#3fb950">$</tspan> Mandate</text>
+<text x="20" y="82" font-size="11.5" fill="#f2cc60">▸ PayPal AI Hackathon · team of 5</text>
+<g font-size="11.5" fill="#c9d1d9"><text x="20" y="108">Spending guardrails for AI shopping agents: every agent</text><text x="20" y="125">purchase is checked against user-set limits before a</text><text x="20" y="142">PayPal sandbox payment. I owned the LLM component.</text></g>
+<text x="20" y="184" font-size="11" fill="#8b949e">LLM · PayPal sandbox<tspan class="cursor" fill="#7dd3fc"> ▋</tspan></text>
+</g>
+</svg>

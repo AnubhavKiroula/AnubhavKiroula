@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="264" viewBox="0 0 840 264" role="img" aria-label="name: Anubhav Kiroula. studying: B.Tech CSE (AI &amp; ML) · Graphic Era Hill University · CGPA 9.18 · 2029. focus: AI safety · reinforcement learning · backend systems. recent: SafetyPulse: 9th globally at the Lexsi AI Safety Hackathon 2026. research: RL for data cleaning, paper selected for publication. community: Technical Core Member, FOSS Club GEHU · IEEE SoC 2026, Rank 2">
+<style>.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}</style>
+<defs><radialGradient id="g" cx=".9" cy="0" r=".9"><stop offset="0" stop-color="#0e7490" stop-opacity=".28"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></radialGradient></defs>
+<rect x=".5" y=".5" width="839" height="263" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x=".5" y=".5" width="839" height="263" rx="10" fill="url(#g)"/>
+<path d="M.5 30h839" stroke="#30363d"/>
+<circle cx="18" cy="15" r="5" fill="#ff5f57"/><circle cx="34" cy="15" r="5" fill="#febc2e"/><circle cx="50" cy="15" r="5" fill="#28c840"/>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace">
+<text x="420" y="19" text-anchor="middle" font-size="11" fill="#8b949e">~/about</text>
+<text x="28" y="62" font-size="14" fill="#e6edf3"><tspan fill="#3fb950">$</tspan> cat about.yaml</text>
+<g font-size="13.5"><text x="28" y="92" fill="#7dd3fc">name:</text><text x="142" y="92" fill="#c9d1d9">Anubhav Kiroula</text>
+<text x="28" y="117" fill="#7dd3fc">studying:</text><text x="142" y="117" fill="#c9d1d9">B.Tech CSE (AI &amp; ML) · Graphic Era Hill University · CGPA 9.18 · 2029</text>
+<text x="28" y="142" fill="#7dd3fc">focus:</text><text x="142" y="142" fill="#c9d1d9">AI safety · reinforcement learning · backend systems</text>
+<text x="28" y="167" fill="#7dd3fc">recent:</text><text x="142" y="167" fill="#c9d1d9">SafetyPulse: 9th globally at the Lexsi AI Safety Hackathon 2026</text>
+<text x="28" y="192" fill="#7dd3fc">research:</text><text x="142" y="192" fill="#c9d1d9">RL for data cleaning, paper selected for publication</text>
+<text x="28" y="217" fill="#7dd3fc">community:</text><text x="142" y="217" fill="#c9d1d9">Technical Core Member, FOSS Club GEHU · IEEE SoC 2026, Rank 2<tspan class="cursor" fill="#7dd3fc"> ▋</tspan></text></g>
+</g>
+</svg>
