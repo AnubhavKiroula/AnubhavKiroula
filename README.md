@@ -31,10 +31,10 @@
 
 ## Achievements
 
-- **Lexsi AI Safety & Alignment Hackathon 2026** — 9th globally (top-20 finalist, Track 2b: AI Safety and Correction)
+- **Lexsi AI Safety & Alignment Hackathon 2026** — 9th of 369 submissions (1,636 registered teams), with [SafetyPulse](https://github.com/PxA-Labs/safetypulse)
+- **Meta × PyTorch National Hackathon 2026** — finalist, top 800 of 52,000+ developers, with the [Data Cleaning RL Environment](https://github.com/AnubhavKiroula/data-cleaning-openenv)
 - **IEEE Summer of Code 2026** — National Top Contributor Award, Rank 2 nationwide
 - **technIEEEks'26 Phase III** — 1st position (CSE Dept & IEEE Student Branch, GEHU) for RL data-cleaning research
-- **Meta × PyTorch National Hackathon** — finalist, top 800 of 52,000+ developers
 
 ---
 
