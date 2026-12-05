@@ -2,16 +2,19 @@
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .reveal { animation: reveal 1.2s steps(24) forwards; }
-    .l1 { clip-path: inset(0 100% 0 0); animation-delay: .3s; }
-    .l2 { opacity: 0; animation: fade .8s ease-out 1.4s forwards; }
-    .l3 { opacity: 0; animation: fade .8s ease-out 2s forwards; }
-    .l4 { clip-path: inset(0 100% 0 0); animation-delay: 2.6s; }
-    .l5 { opacity: 0; animation: fade .8s ease-out 3.8s forwards; }
+    /* Text is visible by default; "both" fill hides it only while an animation is pending,
+       so viewers without SVG animation (or with reduced motion) still see the full header. */
+    .reveal { animation: reveal 1.2s steps(24) both; }
+    .l1 { animation-delay: .3s; }
+    .l2 { animation: fade .8s ease-out 1.4s both; }
+    .l3 { animation: fade .8s ease-out 2s both; }
+    .l4 { animation-delay: 2.6s; }
+    .l5 { animation: fade .8s ease-out 3.8s both; }
     .cursor { animation: blink 1s steps(1) infinite; }
-    @keyframes reveal { to { clip-path: inset(0 0 0 0); } }
-    @keyframes fade { to { opacity: 1; } }
+    @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
     @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <defs>
     <linearGradient id="name" x1="0" x2="1">
