@@ -27,22 +27,12 @@ Second-year B.Tech CSE (AI & ML) student at **Graphic Era Hill University, Dehra
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
-<table>
-  <tr>
-    <td>🥇</td>
-    <td><b>Meta × PyTorch National Hackathon Finalist</b> — Top 800 of 52,000+ developers nationally; built a PyTorch-based solution for efficient model deployment.</td>
-  </tr>
-  <tr>
-    <td>🎓</td>
-    <td><b>CGPA 9.18/10</b> — Consistently among top performers in B.Tech cohort at Graphic Era Hill University.</td>
-  </tr>
-  <tr>
-    <td>📜</td>
-    <td><b>LLM Engineering & Prompt Engineering Specialization (Udemy)</b> — Large language models, prompt optimization, and AI application development.</td>
-  </tr>
-</table>
+- **Lexsi AI Safety & Alignment Hackathon 2026** — 9th globally (top-20 finalist, Track 2b: AI Safety and Correction)
+- **IEEE Summer of Code 2026** — National Top Contributor Award, Rank 2 nationwide
+- **technIEEEks'26 Phase III** — 1st position (CSE Dept & IEEE Student Branch, GEHU) for RL data-cleaning research
+- **Meta × PyTorch National Hackathon** — finalist, top 800 of 52,000+ developers
 
 ---
 
