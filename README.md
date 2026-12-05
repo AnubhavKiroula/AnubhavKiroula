@@ -53,39 +53,31 @@ Second-year B.Tech CSE (AI & ML) student at **Graphic Era Hill University, Dehra
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Activity
 
 <div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=AnubhavKiroula&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=bae6fd&bg_color=0d1117&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AnubhavKiroula&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=bae6fd&bg_color=0d1117&langs_count=8" alt="Top Languages" height="180" />
+  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Total%20Contributions&query=%24.total&url=https%3A%2F%2Fraw.githubusercontent.com%2FAnubhavKiroula%2FAnubhavKiroula%2Foutput%2Fcontributions.json&color=7dd3fc&labelColor=0a2a3a" alt="Total GitHub contributions" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Contributions%20This%20Year&query=%24.thisYear&url=https%3A%2F%2Fraw.githubusercontent.com%2FAnubhavKiroula%2FAnubhavKiroula%2Foutput%2Fcontributions.json&color=7dd3fc&labelColor=0a2a3a" alt="GitHub contributions this year" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=AnubhavKiroula&show_icons=true&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=bae6fd&bg_color=0d1117&count_private=true" alt="GitHub Stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AnubhavKiroula&layout=compact&theme=nord&border_color=7dd3fc&title_color=7dd3fc&icon_color=7dd3fc&text_color=bae6fd&bg_color=0d1117&langs_count=8" alt="Top Languages" height="170" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=AnubhavKiroula&theme=nord&border=7dd3fc&ring=7dd3fc&fire=7dd3fc&currStreakLabel=7dd3fc&sideLabels=bae6fd&dates=bae6fd&background=0d1117" alt="GitHub Streak" />
+  <img src="https://activity-graph.vercel.app/graph?username=AnubhavKiroula&theme=react-dark&custom_title=Recent%20Contribution%20Activity&bg_color=0d1117&color=7dd3fc&line=7dd3fc&point=bae6fd&area=true&hide_border=true" alt="GitHub activity graph" width="100%" />
 </div>
 
 <div align="center">
-  <a href="https://leetcode.com/Anubhav_2007">
-    <img src="https://leetcard.jacoblin.cool/Anubhav_2007?theme=nord" alt="LeetCode Stats" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=AnubhavKiroula&theme=react-dark&custom_title=Recent%20Contribution%20Activity&bg_color=0d1117&color=7dd3fc&line=7dd3fc&point=bae6fd&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%" />
-</div>
-
-<div align="center">
-  <h3>🐍 Contribution Graph Snake</h3>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnubhavKiroula/AnubhavKiroula/output/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnubhavKiroula/AnubhavKiroula/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/AnubhavKiroula/AnubhavKiroula/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/AnubhavKiroula/AnubhavKiroula/output/github-contribution-grid-snake.svg">
   </picture>
-</div>
-
-<div align="center">
-  <h3>🏆 GitHub Trophies</h3>
-  <img src="https://trophy.ryglcloud.net/?username=AnubhavKiroula&theme=nord&no-frame=true&no-bg=true" alt="GitHub Trophies" />
 </div>
 
 ---
