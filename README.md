@@ -1,23 +1,9 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0a2a3a,60:0d3347,100:0d1117&height=240&section=header&text=Anubhav%20Kiroula&fontSize=58&fontColor=7dd3fc&animation=twinkling&fontAlignY=38&desc=Aspiring%20AI%2FML%20Engineer%20%E2%80%94%20Python%20%7C%20Backend%20%7C%20Reinforcement%20Learning&descAlignY=58&descSize=17&descColor=bae6fd" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Anubhav Kiroula — Software Developer, AI/ML Engineer, Backend Systems" />
+</p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=24&duration=3000&pause=1200&color=7dd3fc&center=true&vCenter=true&width=700&lines=Aspiring+ML%2FAI+Engineer;Backend+Developer+%26+System+Designer;Python+%7C+FastAPI+%7C+Docker+%7C+PostgreSQL;Open+to+Internships+%26+Collaborations" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO%20WORK-AI%2FML%20%26%20Backend%20Developer%20Roles-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to Work" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/AnubhavKiroula">
-    <img src="https://komarev.com/ghpvc/?username=AnubhavKiroula&label=Profile+Views&color=7dd3fc&style=flat-square&labelColor=0a2a3a" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/AnubhavKiroula?tab=followers">
-    <img src="https://img.shields.io/github/followers/AnubhavKiroula?label=Followers&style=flat-square&color=7dd3fc&labelColor=0a2a3a" />
-  </a>
+  <img src="https://img.shields.io/badge/%F0%9F%9F%A2%20OPEN%20TO-SWE%20%2F%20ML%20Internships%20%C2%B7%20Remote%20or%20Delhi%2FNCR-7dd3fc?style=for-the-badge&labelColor=0a2a3a&color=0d3347" alt="Open to SWE / ML internships, remote or Delhi/NCR" />
 </div>
 
 ---
